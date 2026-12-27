@@ -6,6 +6,13 @@ Room temperature and humidity on a web page over Wi-Fi, with a buzzer alarm. Mad
 
 ![Wiring / Kabel](images/wiring.png)
 
+
+---
+
+![Web page example / Contoh halaman web](images/halaman_web.png)
+
+*Contoh tampilan, angkanya hanya contoh / Example view, the numbers are samples.*
+
 ---
 
 ## Bahasa Indonesia
@@ -153,12 +160,6 @@ The board isn't getting data from the sensor. Unplug the USB, then check the wir
 
 - **This does not replace a real fire alarm.**
 - Don't heat the sensor with a lighter. Use a hair dryer. The DHT11 is made for 0 to 50 °C.
-
----
-
-![Web page example / Contoh halaman web](images/halaman_web.png)
-
-*Contoh tampilan, angkanya hanya contoh / Example view, the numbers are samples.*
 
 **Diuji / Tested:** kedua program berjalan di NodeMCU asli (Desember 2026). Langkah 1 di sini dirapikan setelah tes dan baru di-compile. / Both programs ran on a real NodeMCU (December 2026). Step 1 here was tidied after the test and has only been compiled since.
 
